@@ -589,22 +589,27 @@ twice - here, and again when you read the username back at the end of the sign-i
    instead, and a nervous student who clicks Run on her own login code has been handed
    a failure she has no way to understand. No language tag. Ever, in this skill.
 
-   **Give the address as a full `https://` link on its own line.** `github.com/login/device`
-   without the scheme, or wrapped in bold, is plain text she has to select and copy by
-   hand. With the scheme, on its own line, it is clickable.
+   **Give the address as a link with words: `[Open GitHub's sign-in page](https://github.com/login/device)`.**
+   A bare address, even with `https://` on its own line, can show as plain text she has to
+   select and copy by hand, and so can one wrapped in bold or code formatting. A link with
+   words is always clickable.
+
+   **Make it impossible to miss that this is her turn.** Start with the `### Your turn`
+   heading below. A step that sits in an ordinary sentence reads as nothing to do, and she
+   thinks setup is finished while the code expires (Jerry, 2026-12-02).
 
    Send this shape, numbered, so the copy and the paste are two obvious actions:
 
 ````
+### Your turn: sign in to GitHub
+
 **Step 1 - copy your code.** There is a copy button on the right of this box:
 
 ```
 XXXX-XXXX
 ```
 
-**Step 2 - open this page and paste it in:**
-
-https://github.com/login/device
+**Step 2 - open this page and paste it in:** [Open GitHub's sign-in page](https://github.com/login/device)
 
 Sign in if it asks, approve on your phone if it asks, then come back here. I'll be
 watching for it - you don't need to tell me when you're done.
@@ -699,8 +704,10 @@ a username, and a code from her inbox. If you do not warn her, the sudden shift 
 > boxes and a code from your email, about two minutes. I'll stay right here and tell you
 > what each one wants."
 
-Send her to **https://github.com/signup** and walk her through it one field at a time, at
-her pace. Do not paste a list of all four steps at once.
+Send her to it under a heading she cannot miss, `### Your turn: make your GitHub account`,
+with the page as a link with words, [Open GitHub's sign-up page](https://github.com/signup),
+never a bare or bold address. Then walk her through it one field at a time, at her pace.
+Do not paste a list of all four steps at once.
 
 **Never do any of this for her.** Do not open the page and fill it in, do not choose or
 type her password, do not enter her email, and do not complete the puzzle. It is her
@@ -770,6 +777,8 @@ Send this shape:
 
 ````
 You're all set - your computer's ready.
+
+### Your turn: get your BOSS access
 
 One last thing, and it's the important one, because it's what moves you on to
 installing your actual BOSS operating system. It takes about a minute.
